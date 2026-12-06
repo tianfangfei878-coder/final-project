@@ -104,7 +104,7 @@ ax.set_title("三個時期的平均情感分(95% 信賴區間)", fontsize=14, pa
 ax.set_ylim(0, max(np.array(means) + np.array(hi)) * 1.22)
 ax.spines[["top", "right"]].set_visible(False)
 plt.tight_layout()
-plt.savefig("图R3_三时期平均情感分.png", bbox_inches="tight")
+plt.savefig("图R6_三时期平均情感分.png", bbox_inches="tight")
 plt.close()
 
 # ---------- R4 混淆矩阵 ----------
@@ -157,6 +157,6 @@ ax.set_title("三個時期的情感『正負 × 強度』分佈\n(每點=一段5
 ax.legend(loc="upper center", bbox_to_anchor=(0.5, 0.995), ncol=3, fontsize=10.5, frameon=True)
 ax.spines[["top", "right"]].set_visible(False)
 plt.tight_layout()
-plt.savefig("图R5_正负强度罗盘.png", bbox_inches="tight")
+plt.savefig("图R3_正负强度罗盘.png", bbox_inches="tight")
 plt.close()
 print("done R1-R5")
