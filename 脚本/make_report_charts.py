@@ -93,7 +93,7 @@ ax.set_title("三个时期的平均情感分(95% 置信区间)", fontsize=14, pa
 ax.set_ylim(0, max(np.array(means) + np.array(hi)) * 1.22)
 ax.spines[["top", "right"]].set_visible(False)
 plt.tight_layout()
-plt.savefig("图R6_三时期平均情感分.png", bbox_inches="tight")
+plt.savefig("圖/图R6_三时期平均情感分.png", bbox_inches="tight")
 plt.close()
 
 # ---------- 图4: 混合矩阵 ----------
@@ -117,7 +117,7 @@ ax.set_ylabel("真实时期", fontsize=12)
 ax.set_title("时期分类器混淆矩阵(单元留一验证)", fontsize=14, pad=10)
 plt.colorbar(im, ax=ax, fraction=0.046, label="行内占比")
 plt.tight_layout()
-plt.savefig("图R4_混淆矩阵.png", bbox_inches="tight")
+plt.savefig("圖/图R4_混淆矩阵.png", bbox_inches="tight")
 plt.close()
 
 # ---------- 图5: 概率散点 ----------
@@ -136,7 +136,7 @@ ax.set_title("分类器对全部 1797 段的时期概率\n(每段概率由未见
 ax.legend(loc="lower right", fontsize=11, frameon=True)
 ax.spines[["top", "right"]].set_visible(False)
 plt.tight_layout()
-plt.savefig("图R7_分类器概率散点.png", bbox_inches="tight")
+plt.savefig("圖/图R7_分类器概率散点.png", bbox_inches="tight")
 plt.close()
 
 # ---------- 图6: 各单元命中率 ----------
@@ -162,7 +162,7 @@ handles = [plt.Rectangle((0, 0), 1, 1, color=C[p]) for p in CLASSES]
 ax.legend(handles, ["早期", "中期", "晚期"], loc="lower right", fontsize=10, frameon=False)
 ax.spines[["top", "right"]].set_visible(False)
 plt.tight_layout()
-plt.savefig("图R5_各单元命中率.png", bbox_inches="tight")
+plt.savefig("圖/图R5_各单元命中率.png", bbox_inches="tight")
 plt.close()
 
 # ---------- 图7: 三线图(ternary) ----------
@@ -194,7 +194,7 @@ ax.axis("off")
 ax.set_title("分类器对全部 1797 段的时期概率(三线图)\n离哪个角越近=模型越认为像那个时期", fontsize=13, pad=8)
 ax.legend(loc="upper right", bbox_to_anchor=(0.98, 0.75), fontsize=10, frameon=True)
 plt.tight_layout()
-plt.savefig("图R8_分类器三线图.png", bbox_inches="tight")
+plt.savefig("圖/图R8_分类器三线图.png", bbox_inches="tight")
 plt.close()
 
 print("done: 图3 图4 图5 图6 图7")

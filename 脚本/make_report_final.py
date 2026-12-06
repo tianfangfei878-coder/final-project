@@ -45,7 +45,7 @@ ax.spines[["top", "right"]].set_visible(False)
 ax.legend(loc="upper right", ncol=1, frameon=False, fontsize=9)
 ax.set_xlim(0, max(left) * 1.02)
 plt.tight_layout()
-plt.savefig("图R1_按作品情感分布.png", bbox_inches="tight")
+plt.savefig("圖/图R1_按作品情感分布.png", bbox_inches="tight")
 plt.close()
 
 # ---------- R2 按时期百分比 ----------
@@ -80,7 +80,7 @@ ax.spines[["top", "right"]].set_visible(False)
 handles = [plt.Rectangle((0, 0), 1, 1, color=S_COL[s]) for s in range(5)]
 ax.legend(handles, S_LAB, loc="upper center", bbox_to_anchor=(0.5, -0.16), ncol=5, frameon=False, fontsize=9)
 plt.tight_layout()
-plt.savefig("图R2_按时期百分比分布.png", bbox_inches="tight")
+plt.savefig("圖/图R2_按时期百分比分布.png", bbox_inches="tight")
 plt.close()
 
 # ---------- R3 平均分±CI ----------
@@ -104,7 +104,7 @@ ax.set_title("三個時期的平均情感分(95% 信賴區間)", fontsize=14, pa
 ax.set_ylim(0, max(np.array(means) + np.array(hi)) * 1.22)
 ax.spines[["top", "right"]].set_visible(False)
 plt.tight_layout()
-plt.savefig("图R6_三时期平均情感分.png", bbox_inches="tight")
+plt.savefig("圖/图R6_三时期平均情感分.png", bbox_inches="tight")
 plt.close()
 
 # ---------- R4 混淆矩阵 ----------
@@ -127,7 +127,7 @@ ax.set_xlabel("模型預測", fontsize=12); ax.set_ylabel("真實時期", fontsi
 ax.set_title("時期分類器混淆矩陣(單元留一驗證)", fontsize=14, pad=10)
 plt.colorbar(im, ax=ax, fraction=0.046, label="行內占比")
 plt.tight_layout()
-plt.savefig("图R4_混淆矩阵.png", bbox_inches="tight")
+plt.savefig("圖/图R4_混淆矩阵.png", bbox_inches="tight")
 plt.close()
 
 # ---------- R5 罗盘 ----------
@@ -157,6 +157,6 @@ ax.set_title("三個時期的情感『正負 × 強度』分佈\n(每點=一段5
 ax.legend(loc="upper center", bbox_to_anchor=(0.5, 0.995), ncol=3, fontsize=10.5, frameon=True)
 ax.spines[["top", "right"]].set_visible(False)
 plt.tight_layout()
-plt.savefig("图R3_正负强度罗盘.png", bbox_inches="tight")
+plt.savefig("圖/图R3_正负强度罗盘.png", bbox_inches="tight")
 plt.close()
 print("done R1-R5")
